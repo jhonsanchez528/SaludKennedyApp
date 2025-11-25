@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaludKennedyApp.Components.MenuCard"
+             x:Name="Root">
+    <Frame
+        x:Name="CardFrame"
+        CornerRadius="20"
+        Padding="15"
+        BackgroundColor="White"
+        HasShadow="True">
+
+        <Frame.GestureRecognizers>
+            <TapGestureRecognizer Tapped="OnCardTapped" />
+        </Frame.GestureRecognizers>
+
+        <VerticalStackLayout Spacing="12" HorizontalOptions="Center" VerticalOptions="Center">
+            <!-- ICONO -->
+            <Image x:Name="IconImage"
+                Source="{Binding Source={x:Reference Root}, Path=Icon}"
+                 WidthRequest="80"
+               HeightRequest="80"
+               Aspect="AspectFit"
+            />
+
+            <!-- TEXTO -->
+            <Label 
+               x:Name="TitleLabel"
+               HorizontalTextAlignment="Center"
+               TextColor="{StaticResource IconColor}"
+               FontSize="14"
+               FontAttributes="Bold"
+                Text="{Binding Title, Source={x:Reference Root}}"
+            />
+        </VerticalStackLayout>
+
+    </Frame>
+</ContentView>
+    

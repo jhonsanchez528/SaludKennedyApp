@@ -1,0 +1,34 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SaludKennedyApp"
+             x:Class="SaludKennedyApp.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <!-- Estilo general para las tarjetas del menú -->
+            <Style x:Key="MenuCardStyle" TargetType="Frame">
+                <Setter Property="HeightRequest" Value="150" />
+                <Setter Property="WidthRequest" Value="150" />
+                <Setter Property="Padding" Value="10" />
+                <Setter Property="CornerRadius" Value="20" />
+                <Setter Property="HasShadow" Value="True" />
+                <Setter Property="BackgroundColor" Value="White" />
+                <Setter Property="BorderColor" Value="#E0E0E0" />
+                <Setter Property="Shadow">
+                    <Setter.Value>
+                        <Shadow Brush="Black" Opacity="0.2" Radius="8" Offset="0,3" />
+                    </Setter.Value>
+                </Setter>
+            </Style>
+
+            <!-- Color para iconos y texto -->
+            <Color x:Key="IconColor">#264757</Color>
+            <SolidColorBrush x:Key="IconBrush" Color="{StaticResource IconColor}" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

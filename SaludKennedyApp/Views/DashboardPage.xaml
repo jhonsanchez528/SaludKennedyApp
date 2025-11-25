@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaludKennedyApp.Views.DashboardPage"
+             Title="Seleccione un Servicio"
+             xmlns:comp="clr-namespace:SaludKennedyApp.Components"
+             BackgroundColor="Grey">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="25">
+            <Label Text="Bienvenido" FontSize="28" FontAttributes="Bold"/>
+
+            <Grid ColumnDefinitions="*,*"
+                  RowDefinitions="Auto,Auto"
+                  ColumnSpacing="20"
+                  RowSpacing="20">
+
+                <comp:MenuCard Grid.Row="0" Grid.Column="0" Tapped="GoCitas" Title="Citas Médicas" Icon="cita.png"/>
+                <comp:MenuCard Grid.Row="0" Grid.Column="1" Tapped="GoAgendar" Title="Agendar nueva cita" Icon="agendar.png"/>
+                <comp:MenuCard Grid.Row="1" Grid.Column="0" Tapped="GoCitas" Title="Cancelar Cita" Icon="cancelar.png"/>
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

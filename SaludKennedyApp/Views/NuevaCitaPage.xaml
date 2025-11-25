@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaludKennedyApp.Views.NuevaCitaPage"
+             xmlns:toolkit="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             Title="Nueva Cita Medica"
+             BackgroundColor="#F6F6F6">
+    <ScrollView>
+        <Grid HorizontalOptions="Center"
+      MaximumWidthRequest="500"
+      Padding="0">
+        <VerticalStackLayout 
+            Spacing="20"
+            Padding="20"
+            HorizontalOptions="Center">
+
+            <!-- Titulo -->
+            <Label Text="Nueva Cita Médica"
+                   HorizontalOptions="Center"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   TextColor="#0A2E3A"/>
+
+            <!-- Mes -->
+            <Frame BackgroundColor="#234556"
+                   Padding="10"
+                   CornerRadius="10"
+                   HorizontalOptions="Center">
+                <Label Text="DICIEMBRE"
+                       FontSize="20"
+                       FontAttributes="Bold"
+                       TextColor="White"
+                       HorizontalTextAlignment="Center"/>
+            </Frame>
+
+            <!-- Calendario -->
+            <Grid x:Name="CalendarGrid"
+                  ColumnDefinitions="*,*,*,*,*,*,*"
+                  RowDefinitions="Auto,Auto,Auto,Auto"
+                  HorizontalOptions="Center"
+                  Padding="0">
+
+                <!-- Aquí el calendario dinámico se cargará desde el .cs -->
+
+            </Grid>
+
+            <!-- Opciones -->
+            <VerticalStackLayout WidthRequest="350" Spacing="25">
+
+                <!-- Especialidad -->
+                <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto">
+                    <Label Text="Especialidad" 
+                           FontSize="15"
+                           VerticalOptions="Center"/>
+
+                    <Frame Grid.Column="1" 
+                           BackgroundColor="#234556"
+                           CornerRadius="20"
+                           HasShadow="False"
+                           Padding="10,5">
+                        <HorizontalStackLayout>
+                            <Label Text="Medicina General"
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Label Text=">" 
+                                   TextColor="White"
+                                   FontSize="14"
+                                   Margin="5,0,0,0"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <!-- Hora -->
+                <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto">
+                    <Label Text="Hora" 
+                           FontSize="15"
+                           VerticalOptions="Center"/>
+
+                    <Frame Grid.Column="1" 
+                           BackgroundColor="#234556"
+                           CornerRadius="20"
+                           HasShadow="False"
+                           Padding="10,5">
+                        <HorizontalStackLayout>
+                            <Label Text="3:00 PM"
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Label Text=">" 
+                                   TextColor="White"
+                                   FontSize="14"
+                                   Margin="5,0,0,0"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+                </Grid>
+
+                <!-- Médico -->
+                <Grid ColumnDefinitions="*, Auto" RowDefinitions="Auto">
+                    <Label Text="Médico" 
+                           FontSize="15"
+                           VerticalOptions="Center"/>
+
+                    <Frame Grid.Column="1" 
+                           BackgroundColor="#234556"
+                           CornerRadius="20"
+                           HasShadow="False"
+                           Padding="10,5">
+                        <HorizontalStackLayout>
+                            <Label Text="Pepito Pérez"
+                                   TextColor="White"
+                                   FontSize="14"/>
+                            <Label Text=">" 
+                                   TextColor="White"
+                                   FontSize="14"
+                                   Margin="5,0,0,0"/>
+                        </HorizontalStackLayout>
+                    </Frame>
+                </Grid>
+
+            </VerticalStackLayout>
+
+            <!-- Botón Confirmar -->
+            <Button Text="Confirmar Cita"
+                    BackgroundColor="#234556"
+                    TextColor="White"
+                    CornerRadius="30"
+                    FontAttributes="Bold"
+                    HeightRequest="55"
+                    WidthRequest="380"/>
+
+            <!-- Botón Cancelar -->
+            <Button Text="Cancelar Cita"
+                    BackgroundColor="#D33F43"
+                    TextColor="White"
+                    CornerRadius="30"
+                    FontAttributes="Bold"
+                    HeightRequest="55"
+                    WidthRequest="380"/>
+
+        </VerticalStackLayout>
+        </Grid>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SaludKennedyApp.Views.DetalleCitaPage"
+             Title="Detalle de la Cita"
+             >
+    <Frame>
+        <VerticalStackLayout>
+            <Label Text="Fecha: 15 Feb 2025"/>
+            <Label Text="Hora: 10:30 AM"/>
+            <Label Text="Doctor: Dra. Rodríguez"/>
+            <Label Text="Motivo: Consulta general"/>
+        </VerticalStackLayout>
+    </Frame>
+</ContentPage>
